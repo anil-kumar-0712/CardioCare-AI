@@ -4,6 +4,7 @@
 const fs = require("fs");
 const path = require("path");
 const mongoose = require("mongoose");
+const { connectDB } = require("../src/config/db");
 const env = require("../src/config/env");
 const KnowledgeChunk = require("../src/models/KnowledgeChunk");
 const { embed, EMBED_DIM } = require("../src/services/gemini");
@@ -47,7 +48,7 @@ async function ensureIndex() {
 }
 
 (async () => {
-  await mongoose.connect(env.mongoUri);
+  await connectDB(env.mongoUri);
   const files = fs.readdirSync(DIR).filter((f) => f.endsWith(".md")).sort();
   let total = 0;
   for (const file of files) {
