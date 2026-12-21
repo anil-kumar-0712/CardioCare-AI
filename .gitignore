@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Dependencies / builds
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.expo/
+dist/
+web-build/
+
+# Runtime data
+backend/uploads/
+ml-service/data/raw/

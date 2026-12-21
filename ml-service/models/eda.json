@@ -1,0 +1,83 @@
+{
+  "rows": 920,
+  "rows_per_site": {
+    "cleveland": 303,
+    "hungarian": 294,
+    "va": 200,
+    "switzerland": 123
+  },
+  "prevalence_overall": 0.553,
+  "prevalence_per_site": {
+    "cleveland": 0.459,
+    "hungarian": 0.361,
+    "switzerland": 0.935,
+    "va": 0.745
+  },
+  "missing_fraction": {
+    "age": 0.0,
+    "sex": 0.0,
+    "cp": 0.0,
+    "trestbps": 0.065,
+    "chol": 0.22,
+    "fbs": 0.098,
+    "restecg": 0.002,
+    "thalach": 0.06,
+    "exang": 0.06,
+    "oldpeak": 0.067,
+    "slope": 0.336,
+    "ca": 0.664,
+    "thal": 0.528
+  },
+  "numeric_summary": {
+    "age": {
+      "count": 920.0,
+      "mean": 53.5,
+      "std": 9.4,
+      "min": 28.0,
+      "25%": 47.0,
+      "50%": 54.0,
+      "75%": 60.0,
+      "max": 77.0
+    },
+    "trestbps": {
+      "count": 860.0,
+      "mean": 132.3,
+      "std": 18.5,
+      "min": 80.0,
+      "25%": 120.0,
+      "50%": 130.0,
+      "75%": 140.0,
+      "max": 200.0
+    },
+    "chol": {
+      "count": 718.0,
+      "mean": 246.8,
+      "std": 58.5,
+      "min": 85.0,
+      "25%": 210.0,
+      "50%": 239.5,
+      "75%": 276.8,
+      "max": 603.0
+    },
+    "thalach": {
+      "count": 865.0,
+      "mean": 137.5,
+      "std": 25.9,
+      "min": 60.0,
+      "25%": 120.0,
+      "50%": 140.0,
+      "75%": 157.0,
+      "max": 202.0
+    },
+    "oldpeak": {
+      "count": 858.0,
+      "mean": 0.9,
+      "std": 1.1,
+      "min": -2.6,
+      "25%": 0.0,
+      "50%": 0.5,
+      "75%": 1.5,
+      "max": 6.2
+    }
+  }
+}

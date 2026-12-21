@@ -1,0 +1,44 @@
+services:
+  - type: web
+    name: cardiocare-ml
+    runtime: docker
+    plan: free
+    dockerfilePath: ./ml-service/Dockerfile
+    dockerContext: ./ml-service
+    healthCheckPath: /health
+    envVars:
+      - key: ENV
+        value: prod
+      - key: ML_INTERNAL_KEY
+        sync: false
+
+  - type: web
+    name: cardiocare-api
+    runtime: docker
+    plan: free
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_ACCESS_SECRET
+        generateValue: true
+      - key: ML_SERVICE_URL
+        sync: false
+      - key: ML_INTERNAL_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: MAIL_WEBHOOK_URL
+        sync: false
+      - key: MAIL_WEBHOOK_SECRET
+        sync: false
+      - key: MAIL_FROM
+        value: "CardioCare AI <anilrongali108@gmail.com>"
+      - key: PUBLIC_BASE_URL
+        sync: false
+      - key: CORS_ORIGINS
+        value: http://localhost:8081

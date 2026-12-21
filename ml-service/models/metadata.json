@@ -1,0 +1,34 @@
+{
+  "model_version": "202612051552",
+  "algorithm": "RandomForestClassifier + sigmoid calibration",
+  "sklearn_version": "1.9.1",
+  "dataset": "UCI Heart Disease (Cleveland, Hungarian, Switzerland, VA Long Beach), n=920",
+  "dataset_doi": "10.24432/C52P4X",
+  "target": "Angiographic coronary artery disease present (num > 0, >50% vessel narrowing)",
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalach",
+    "oldpeak",
+    "sex",
+    "cp",
+    "fbs",
+    "restecg",
+    "exang"
+  ],
+  "reference_patient": {
+    "age": 54.0,
+    "trestbps": 130.0,
+    "chol": 239.5,
+    "thalach": 140.0,
+    "oldpeak": 0.5,
+    "sex": "1",
+    "cp": "4",
+    "fbs": "0",
+    "restecg": "0",
+    "exang": "0"
+  },
+  "held_out_roc_auc": 0.863,
+  "intended_use": "Educational risk estimate for adults; NOT a diagnosis."
+}

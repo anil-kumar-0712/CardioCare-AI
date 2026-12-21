@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-05T15:52:41.551455+00:00",
+  "split": "80/20 stratified by site and outcome; test set used once",
+  "cv_roc_auc_train": {
+    "logistic_regression": 0.874,
+    "random_forest": 0.876
+  },
+  "rf_best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 10,
+    "n_estimators": 300
+  },
+  "held_out_test": {
+    "logistic_regression": {
+      "accuracy": 0.793,
+      "precision": 0.796,
+      "recall": 0.843,
+      "f1": 0.819,
+      "roc_auc": 0.87,
+      "brier": 0.145,
+      "n": 184
+    },
+    "random_forest": {
+      "accuracy": 0.788,
+      "precision": 0.784,
+      "recall": 0.853,
+      "f1": 0.817,
+      "roc_auc": 0.867,
+      "brier": 0.146,
+      "n": 184
+    },
+    "random_forest_calibrated": {
+      "accuracy": 0.783,
+      "precision": 0.782,
+      "recall": 0.843,
+      "f1": 0.811,
+      "roc_auc": 0.863,
+      "brier": 0.146,
+      "n": 184
+    }
+  },
+  "calibration_curve_rf_calibrated": {
+    "mean_predicted": [
+      0.099,
+      0.302,
+      0.497,
+      0.714,
+      0.892
+    ],
+    "observed_fraction": [
+      0.111,
+      0.333,
+      0.444,
+      0.677,
+      0.894
+    ]
+  },
+  "leave_one_site_out": {
+    "cleveland": {
+      "logistic_regression": {
+        "accuracy": 0.776,
+        "precision": 0.718,
+        "recall": 0.842,
+        "f1": 0.775,
+        "roc_auc": 0.861,
+        "brier": 0.158,
+        "n": 303
+      },
+      "random_forest_calibrated": {
+        "accuracy": 0.713,
+        "precision": 0.637,
+        "recall": 0.871,
+        "f1": 0.736,
+        "roc_auc": 0.86,
+        "brier": 0.172,
+        "n": 303
+      }
+    },
+    "hungarian": {
+      "logistic_regression": {
+        "accuracy": 0.799,
+        "precision": 0.672,
+        "recall": 0.868,
+        "f1": 0.757,
+        "roc_auc": 0.889,
+        "brier": 0.147,
+        "n": 294
+      },
+      "random_forest_calibrated": {
+        "accuracy": 0.796,
+        "precision": 0.664,
+        "recall": 0.877,
+        "f1": 0.756,
+        "roc_auc": 0.882,
+        "brier": 0.153,
+        "n": 294
+      }
+    },
+    "switzerland": {
+      "logistic_regression": {
+        "accuracy": 0.74,
+        "precision": 0.966,
+        "recall": 0.748,
+        "f1": 0.843,
+        "roc_auc": 0.733,
+        "brier": 0.185,
+        "n": 123
+      },
+      "random_forest_calibrated": {
+        "accuracy": 0.715,
+        "precision": 0.965,
+        "recall": 0.722,
+        "f1": 0.826,
+        "roc_auc": 0.766,
+        "brier": 0.168,
+        "n": 123
+      }
+    },
+    "va": {
+      "logistic_regression": {
+        "accuracy": 0.745,
+        "precision": 0.814,
+        "recall": 0.852,
+        "f1": 0.833,
+        "roc_auc": 0.751,
+        "brier": 0.165,
+        "n": 200
+      },
+      "random_forest_calibrated": {
+        "accuracy": 0.74,
+        "precision": 0.813,
+        "recall": 0.846,
+        "f1": 0.829,
+        "roc_auc": 0.737,
+        "brier": 0.173,
+        "n": 200
+      }
+    }
+  },
+  "deployed_model": "random_forest_calibrated (refit on all 920 rows)"
+}
